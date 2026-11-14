@@ -1,0 +1,57 @@
+site_name: PAAL OAK-D Pipeline
+site_description: Sow posture classification and vulva measurement from OAK-D ToF camera data
+site_url: https://mupaal.github.io/OAK-data-processing/
+repo_url: https://github.com/MUPAAL/OAK-data-processing
+repo_name: MUPAAL/OAK-data-processing
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+  - include-markdown
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Tutorials:
+      - Posture classification (Task A): tutorials/posture.md
+      - Vulva measurement (Task B): tutorials/vulva.md
+      - Colab notebook: tutorials/colab.md
+  - Reference:
+      - Methodology: METHODOLOGY.md
+      - Known issues: reference/known-issues.md
+      - Changelog: reference/changelog.md

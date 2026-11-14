@@ -20,3 +20,6 @@ depthmap_rect/
 # Local tooling
 .claude/
 .vscode/
+
+# MkDocs build output
+site/
