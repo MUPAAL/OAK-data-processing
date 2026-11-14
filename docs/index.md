@@ -9,8 +9,6 @@ The pipeline has two parts:
 | **A: Posture classification** | Labels every stall frame as standing, sitting or lying and summarises posture changes per sow per day | Production (98.4% on held-out pigs) |
 | **B: Vulva measurement** | Builds 3D point clouds from depth frames and measures vulva length, width and volume for estrus detection | In progress |
 
-![Posture heatmap: one row per sow, colour = posture over time](assets/posture_heatmap.png)
-
 ## Where to start
 
 - **New to the project?** Read [Getting started](getting-started.md) to install and check your setup.
